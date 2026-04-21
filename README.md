@@ -1,16 +1,31 @@
-## Hi there 👋
+# 👋 Hey, I'm Paul Naeger
 
-<!--
-**paulieboi33-stack/paulieboi33-stack** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **AI & Machine Learning student** @ Lone Star College, The Woodlands TX  
+🔒 Building real cybersecurity tools, trading bots, and AI automation  
+📍 Texas | 🐦 [@NaegerPaul41725](https://twitter.com/NaegerPaul41725)
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🚀 Projects
+
+### 🛡️ [Threat Intelligence Platform](https://github.com/paulieboi33-stack/threat-intelligence-platform)
+Multi-agent cybersecurity system with live CVE tracking from NVD & CISA KEV (1,500+ actively exploited vulnerabilities), AI threat analysis, and a real-time Streamlit dashboard.
+`Python` `Multi-Agent AI` `Streamlit` `SQLite` `REST APIs`
+
+---
+
+## 🛠️ Skills
+`Python` `AI/ML` `Multi-Agent Systems` `Cybersecurity` `REST APIs` `SQLite` `Streamlit` `Data Analysis`
+
+---
+
+## 📊 Currently Learning
+- AI & Machine Learning (AAS Program)
+- Autonomous agent architectures
+- Cybersecurity threat analysis
+- Crypto trading algorithms
+
+---
+
+*Building toward a career in AI and tech. One project at a time.* 🦁
+
